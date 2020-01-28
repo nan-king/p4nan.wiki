@@ -14,7 +14,7 @@
 
 <a href="lesson1/nan.html"> <img class="sample"  src="/images/lesson1/cycle.jpg"/></a>
     
-## [二维图像： 国旗和七巧板}](https://nan.xidea.org/lesson2/)
+## [二维图像： 国旗和七巧板](https://nan.xidea.org/lesson2/)
 
     1. 让孩子了解rgb三原色，增强二维坐标感觉。
     2. 七角板的绘制让孩子了解平面坐标和多边形的关系。巩固坐标知识和基本的函数调用方法。
